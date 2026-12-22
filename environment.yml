@@ -1,0 +1,19 @@
+name: h3n2-hi-site-agreement
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11.13
+  - pip
+  - mafft=7.526
+  - fasttree=2.1.11
+  - numpy=1.26.3
+  - pandas=2.1.4
+  - scipy=1.11.4
+  - scikit-learn=1.4.0
+  - lightgbm=4.2.0
+  - shap=0.44.0
+  - biopython=1.85
+  - matplotlib=3.8.2
+  - seaborn=0.13.1
+  - rapidfuzz>=3.0

@@ -1,0 +1,35 @@
+# Raw & intermediate downloaded inputs (public + restricted GISAID)
+H3N2/H3N2_HI_data.tsv
+H3N2/H3N2_seq_data.tsv
+H3N2/genbank_sequences.fasta
+H3N2/gisaid_sequences.fasta
+H3N2/output/
+H3N2-patristic/
+H3N2-WIC/data/
+H3N2-WIC/manifests/
+H3N2-WIC/metadata/
+H3N2-WIC/output/
+H3N2-WIC/publication/
+H3N2-WIC-no-egg-no-mixed-no-unknown/
+H3N2-WIC-patristic/
+H3N2-WIC-patristic-no-egg-no-mixed-no-unknown/
+
+# Generated analysis outputs
+results/
+
+# Restricted sequence & metadata file types (safety net)
+*.fasta
+*.fa
+*.fna
+*.faa
+*.xls
+*.xlsx
+
+# Python / OS / editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.Rhistory
+.RData
+*.log

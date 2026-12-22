@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or reproducibility pipeline, please cite the accompanying article."
+title: "What does agreement on hemagglutinin positions tell us about influenza A(H3N2) antigenic evolution?"
+type: software
+authors:
+  - family-names: Meyer
+    given-names: Austin G.
+    orcid: "https://orcid.org/0000-0002-0581-800X"
+    affiliation: "Department of Pediatrics, Baylor Scott & White Medical Center, McLane Children's Hospital; Baylor College of Medicine, Temple, TX, USA"
+  - family-names: Santillana
+    given-names: Mauricio
+    affiliation: "Department of Physics, Northeastern University, Boston, MA, USA"
+repository-code: "https://github.com/ausmeyer/h3n2-hi-site-agreement"
+license: MIT
+keywords:
+  - influenza A(H3N2)
+  - antigenic drift
+  - hemagglutination inhibition
+  - machine learning
+  - Shapley additive explanations
+  - hemagglutinin
